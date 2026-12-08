@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Me</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="visually-hidden-focusable" href="#main">Skip to main content</a>
+  <header class="container d-flex flex-wrap justify-content-between py-3">
+    <nav class="nav nav-pills" aria-label="Main"><a class="nav-link" href="index.html">Home</a><a class="nav-link active" href="about.html" aria-current="page">About Me</a><a class="nav-link" href="resume.html">Resume</a></nav>
+    <button type="button" id="theme" class="btn btn-outline-secondary" aria-pressed="false">Dark mode</button>
+  </header>
+  <main id="main" class="container">
+    <div class="row g-4">
+      <article class="col-md-7">
+<h1> About Jacob Sokol</h1>
+  <p> I am currently a Junior at Kansas State University studying Management Information Systems</p>
+
+  <h2> Background</h2>
+  <p> I was born in Waupaca, WI</p>
+  <p> Moved to Wichita, KS in 2011 when I was in Kindergarten</p>
+  <p> In 2017 I moved to Tulsa, OK but then moved back to Wichita after 6 months</p>
+  <p> In 2024 I moved to Manhattan, KS to study at Kansas State University</p>
+
+  <h2> Outside of school I like to </h2>
+  <ul>
+    <li> Compete in Powerlifting </li>
+    <li> Hang out with friends </li>
+    <li> Walk around Campus </li>
+  </ul>
+  <h2> Schooling </h2>
+  <p> Graduated Kapaun Mt. Carmel 2024</p>
+  <p> Studying at Kansas State University </p>
+  <ul> 
+    <li> Majoring in Management Information Systems</li>
+    <li> Certificate in both Computer Science and Data Analysis </li>
+  </ul>
+      </article>
+      <aside class="col-md-5">
+        <form id="contact" class="card card-body" novalidate>
+          <h2>Contact form demo</h2>
+          <p>This checks your entries. It does not send them.</p>
+          <label for="name" class="form-label">Name</label>
+          <input id="name" class="form-control mb-3" autocomplete="name">
+          <label for="email" class="form-label">Email</label>
+          <input id="email" type="email" class="form-control mb-3" autocomplete="email">
+          <button class="btn btn-primary">Check my entries</button>
+          <p id="result" class="mt-3" role="status"></p>
+        </form>
+      </aside>
+    </div>
+  </main>
+  <footer class="text-center py-4"><p>Created by Jacob Sokol</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>

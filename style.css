@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; }
+h1 { font-weight: bold; text-align: center; margin-bottom: 20px; }
+h2 { font-size: 1.5rem; font-weight: bold; }
+p, li { font-size: 18px; }
+footer { border-top: 3px solid #512888; margin-top: 30px; }
+.barbell { fill: currentColor; max-width: 100%; animation: lift 2s ease-in-out infinite alternate; }
+@keyframes lift { from { transform: translateY(10px); } to { transform: translateY(-10px); } }
+@media (prefers-reduced-motion: reduce) { .barbell { animation: none; } }
